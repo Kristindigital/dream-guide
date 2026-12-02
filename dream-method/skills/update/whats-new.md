@@ -4,6 +4,10 @@
 Newest version first. Written for students: plain words, 2 to 4 lines per version.
 This is the only copy to edit. `build.sh` copies it into the update skill.
 
+## 0.6.4
+
+- **Keeping your listings safe:** your guide now keeps other companies' brand and character names (like Elf on the Shelf, Disney or Bluey) out of your titles, tags, descriptions and pins, and finds the plain words buyers also search, to help keep your listings from being pulled for using someone else's name. Already selling? Type **Check my listing** and your guide will look for them.
+
 ## 0.6.3
 
 - **Claude Code, on Claude Pro or higher:** your DREAM can now live in Claude Code, the **</>** button at the top left of the Claude app on your computer. Your guide saves your notes for you after every decision, and any new chat picks up with **Keep going**, so there's no more copying your notes. To move, type **Move me to Claude Code**, and your guide walks you through it one step at a time.

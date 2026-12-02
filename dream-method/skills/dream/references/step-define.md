@@ -131,6 +131,7 @@ For each idea, keep it to four short lines:
 
 Then check each idea against Kristin's narrow-down questions (specific problem? specific person? could they make a first version in Canva? would it make someone's life easier?) and **recommend one**: the fastest to create and the most likely to sell first. Show it first as **⭐ My pick**, with why in one line. They pick, or just say yes to yours.
 Two quiet checks before you recommend (see `why-people-buy.md`, sections 2 and 3): could the buyer *see* the result, and does it touch money, looks and health, love and family, or relief? Favor the idea that does both.
+If an idea leans on someone else's brand or characters (a Bluey party kit), make it their own instead, with its own theme and name (`rules.md`, rule 24).
 
 ## Round 7: Working title and one-line promise
 

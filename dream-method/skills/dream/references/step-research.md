@@ -64,6 +64,7 @@ Build phrases from the real buyer language, the listings you found, and search-b
 - About 20 phrases written the way a real person types them
 - About 10 that show someone is ready to buy ("printable", "template", "planner", "for beginners", and so on)
 - 5 to avoid because they're too broad, too crowded for a new seller, or for the wrong buyer (for example "business budget" or "college budget" when they sell to moms)
+- **Any phrase with someone else's brand in it** (a brand, character, show or toy) goes on the avoid list too, next to the plain phrase buyers also type, if you found one (`rules.md`, rule 24). For example "elf on the shelf printable" → "christmas elf printable".
 
 Then boil it down to their **keyword set**, which every title, page, image and post will use (`why-people-buy.md`, section 15):
 - **Main keyword:** the single best phrase to start their product name and title with
