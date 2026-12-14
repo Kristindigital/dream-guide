@@ -3,6 +3,10 @@
 Newest version first. Written for students: plain words, 2 to 4 lines per version.
 This is the only copy to edit. `build.sh` copies it into the update skill.
 
+## 0.6.5
+
+- **Your guide can set up your shop with you, in your browser:** on Claude Pro or higher, on a computer, connect Claude's free Chrome extension, and your guide fills in your shop and your listing on Stan Store, Beacons, Payhip, Gumroad or Skool while you watch. You still sign in, do the money and ID parts, and click Publish yourself. Type **Set up my shop for me** when you reach your shop.
+
 ## 0.6.4
 
 - **Keeping your listings safe:** your guide now keeps other companies' brand and character names (like Elf on the Shelf, Disney or Bluey) out of your titles, tags, descriptions and pins, and finds the plain words buyers also search, to help keep your listings from being pulled for using someone else's name. Already selling? Type **Check my listing** and your guide will look for them.

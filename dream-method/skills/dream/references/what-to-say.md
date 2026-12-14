@@ -59,6 +59,9 @@ Kristin also gives students this list as a printable, so the wording here matche
 
 - **"Where should I sell this?"**
 - **"Help me set up my shop."**
+<!-- paid-only -->
+- **"Set up my shop for me."** (I fill it in for you in Google Chrome, on a computer)
+<!-- /paid-only -->
 - **"Write my title and description."**
 - **"Make my mockups."**
 - **"How does my buyer get the file after they pay?"**

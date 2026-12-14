@@ -117,6 +117,10 @@ Then tell them, in one or two lines, which images that storefront needs. Say you
 
 Adding the product itself comes later, in Round 9. Follow the same rules as Round 9: 3 to 5 steps per message, and the identity and money clicks are theirs.
 
+<!-- paid-only -->
+**Offer Claude in Chrome first** (Kristin, Dec 14, 2026), on Stan Store, Beacons, Payhip, Gumroad, Skool or any other browser storefront, never Etsy or Systeme.io: follow `chrome.md`, section 1. If they say yes, connect it (section 2), then do the steps below with them in their browser. You type and click, and the sign-in, money, ID and Publish clicks stay theirs (section 3).
+<!-- /paid-only -->
+
 1. **Shop name first: one overarching brand name,** not a product name. Most shops grow to several products for the same buyer, so the name must fit all of them.
    - **Suggest 5 options broad enough for the whole shop:** built from their buyer, their niche or their own name, and short, easy to say and easy to spell.
      - Too narrow: "PaydayPlannerMom", "BillPlannerPrints".
@@ -469,6 +473,10 @@ Their shop was set up in Round 2, or already existed. Now add the product. Walk 
 - **Payhip:** steps 3 to 6.
 - **Gumroad:** steps 3 to 9.
 - **Any other platform:** its official steps, looked up live (`storefronts.md`, "Any other platform").
+
+<!-- paid-only -->
+**Their notes say "Shop helper: Chrome"?** Fill in the listing with them in their browser (`chrome.md`, sections 3 and 4). If this is a new chat, they turn **Claude in Chrome** on again first (**+** → **Connectors**). Everything below still applies, and the Publish click is theirs.
+<!-- /paid-only -->
 
 Then:
 - **Hand them a short list of which image goes where** (`shop-look.md`): the hero mockup first, then the rest in order.

@@ -88,6 +88,9 @@ Rules of thumb:
 - **Search + social later is a great path.** Start on Etsy for search traffic and add a link-in-bio store when they start posting (Market).
 - **Product type matters.** Template packs need somewhere to hold a Canva link (all of these work, with their access PDF). Courses and memberships fit Skool, Systeme.io, Stan, Beacons Creator Plus, Payhip or Gumroad better than Etsy. Build the course itself with `course-building.md`, whichever platform they pick.
 - **Some platforms let you build for them.** If Systeme.io's connector is connected, you can build much of their store directly (see Systeme.io). For the others, you write everything and they click.
+<!-- paid-only -->
+- **Or, on Claude Pro or higher, you click too:** with Claude in Chrome connected, you fill in their shop and listing in their own browser while they watch, on any storefront except Etsy and Systeme.io (`chrome.md`). Signing in, money, ID and the Publish click stay theirs.
+<!-- /paid-only -->
 - **Etsy needs their own designs.** PLR content sold as-is breaks Etsy's rules (digital items must be made or designed by the seller).
 
 ---
