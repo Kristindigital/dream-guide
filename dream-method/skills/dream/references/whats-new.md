@@ -3,6 +3,10 @@
 Newest version first. Written for students: plain words, 2 to 4 lines per version.
 This is the only copy to edit. `build.sh` copies it into the update skill.
 
+## 0.6.6
+
+- **Claude Code's new look:** Claude Code now picks your folder with a button at the top. Your guide's steps match it: click **+ New**, then the folder button, then **My DREAM Business**, and type **Keep going**.
+
 ## 0.6.5
 
 - **Your guide can set up your shop with you, in your browser:** on Claude Pro or higher, on a computer, connect Claude's free Chrome extension, and your guide fills in your shop and your listing on Stan Store, Beacons, Payhip, Gumroad or Skool while you watch. You still sign in, do the money and ID parts, and click Publish yourself. Type **Set up my shop for me** when you reach your shop.
@@ -14,7 +18,7 @@ This is the only copy to edit. `build.sh` copies it into the update skill.
 ## 0.6.3
 
 - **Claude Code, on Claude Pro or higher:** your DREAM can now live in Claude Code, the **</>** button at the top left of the Claude app on your computer. Your guide saves your notes for you after every decision, and any new chat picks up with **Keep going**, so there's no more copying your notes. To move, type **Move me to Claude Code**, and your guide walks you through it one step at a time.
-- **Starting in Claude Code:** click **</>** at the top left of the Claude app, then **+ New** without choosing a folder, type **Let's start my DREAM**, and your guide makes a **My DREAM Business** folder in your Documents to keep your notes safe.
+- **Starting in Claude Code:** click **</>** at the top left of the Claude app, then **+ New**, click the folder button at the top and choose **Start from scratch** (older look: no folder), type **Let's start my DREAM**, and your guide makes a **My DREAM Business** folder in your Documents to keep your notes safe.
 
 ## 0.6.2
 
