@@ -114,6 +114,7 @@ Good starting matches (a suggestion, never a rule):
 - **They already have people** (a list, a group, past buyers): start there. It's the fastest way to a first sale.
 - **Teachers and homeschool sellers:** Teachers Pay Teachers can be their main place (`market-places.md`, section 10). Check the exclusive rule against where else they sell.
 - **Planners, journals and workbooks:** once their main place is running, a printed version on Amazon through KDP is a strong second place.
+- **Selling a printed book on Amazon KDP:** Amazon search is already working for them, through their keywords and categories. Add **Pinterest** or **their own people** to send more readers to their Amazon page (`kdp.md`, section 4).
 
 Show your recommendation in a few lines: the place, why it fits them (from their notes), and what a normal week looks like. Then:
 

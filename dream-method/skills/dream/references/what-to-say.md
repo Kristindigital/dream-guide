@@ -58,6 +58,7 @@ Kristin also gives students this list as a printable, so the wording here matche
 ## A: Apply (your shop)
 
 - **"Where should I sell this?"**
+- **"Sell it on Amazon as a printed book."**
 - **"Help me set up my shop."**
 <!-- paid-only -->
 - **"Set up my shop for me."** (I fill it in for you in Google Chrome, on a computer)

@@ -25,6 +25,7 @@ It works in rounds. **Each round is one short message from you, then you wait.**
 
 **Read before you start:**
 - `storefronts.md`: the platforms, who can get paid where, and each platform's setup steps.
+- `kdp.md`: when their storefront is Amazon KDP (a printed book on Amazon). It replaces the rounds below, one for one.
 - `why-people-buy.md`: sections 5 and 7 (the promise and its versions), 9 to 12 (the gap, real urgency, who it's for, selling without feeling salesy), 14 (plain, specific words) and 15 (keywords everywhere).
 - `sales-pages.md`: for any page a buyer lands on (Stan, Beacons, Systeme.io, Payhip, Gumroad, Skool's About page).
 - `upsells-and-funnels.md`: for add-ons, when they have a second product.
@@ -86,6 +87,7 @@ Keep it to that. Never say it builds the whole shop, or that it's done for them 
 - If you share one of Kristin's links, disclose it (`storefronts.md`).
 - **Their choice is theirs.** If they prefer another platform that can pay them, go with it.
 - **Search and social, both?** Start with one. They can add the second later in Market.
+- **A printed book on Amazon** (`kdp.md`, section 1): when their product works as a printed book (a journal, notebook, logbook, planner, coloring or activity book, or workbook) and they want buyers to find it in Amazon search, Amazon KDP can be their storefront. Recommend it only for a product like that, and say its trade-offs in one line (Amazon prints and ships each copy, they earn a royalty after printing costs, and Amazon keeps the buyer's details). **Once they choose Amazon KDP, every round of Apply follows `kdp.md`, section 3, instead of the rounds below.**
 
 Save the platform, and why, in their notes.
 Then tell them, in one or two lines, which images that storefront needs. Say you'll make every one in Canva in Rounds 4 and 5 (`shop-look.md`, the image kit).
@@ -113,6 +115,7 @@ Then tell them, in one or two lines, which images that storefront needs. Say you
 - **Gumroad:** steps 1 and 2.
 - **Skool:** `skool.md` Steps 1 to 3.
 - **Systeme.io:** sign up and connect payments.
+- **Amazon KDP:** `kdp.md`, section 3, Round 2 (their KDP account; there's no shop to design).
 - **Any other platform** (ThriveCart, Podia, Kajabi and so on): `storefronts.md`, "Any other platform". Look up its official steps live, then follow this same shape.
 
 Adding the product itself comes later, in Round 9. Follow the same rules as Round 9: 3 to 5 steps per message, and the identity and money clicks are theirs.

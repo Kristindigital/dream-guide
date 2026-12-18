@@ -36,6 +36,7 @@ Check this first. A platform that can't pay them out is never the answer, howeve
 | **Skool** | Paid to their local bank in local currency in about 150 countries (including India, Pakistan, the Philippines, Nigeria, Kenya, Ghana). Check Skool's list. |
 | **Gumroad** | Bank payouts in local currency in 100+ countries, PayPal in most others. **The best fallback when nothing else works.** |
 | **Shopify** | Depends on which payment providers work in their country. |
+| **Amazon KDP** (a printed book) | Accounts from about 200 countries. Royalties by direct deposit, wire or check, depending on where their bank is; no PayPal (`kdp.md`, section 1). |
 
 **Etsy Payments countries** (* = needs a free Payoneer account):
 Argentina*, Australia, Austria, Belgium, Brazil*, Bulgaria, Canada, Chile*, Croatia, Cyprus, Czech Republic, Denmark, Egypt*, Estonia, Finland, France, Georgia*, Germany, Greece, Hong Kong, Hungary, India*, Indonesia, Ireland, Israel, Italy, Japan*, Kazakhstan*, Latvia, Lithuania, Luxembourg, Malaysia, Malta, Mexico, Morocco, Netherlands, New Zealand, Norway, Pakistan*, Peru*, Philippines, Poland, Portugal, Romania, Serbia*, Singapore, Slovakia, Slovenia, South Africa, South Korea*, Spain, Sweden, Switzerland, Thailand*, Türkiye, Ukraine*, United Arab Emirates*, United Kingdom, United States and territories, Vietnam. (New shops can't open in China.)
@@ -82,6 +83,7 @@ These are Kristin's picks ("built for" and "why this is for you").
 | Want a community, a course or membership, or a free community that also sells their product inside | **Skool** (full guide: `skool.md`) | Community, classroom and calls in one place. A free group can sell their product as a one-time "Buy now" course. |
 | Want the fastest, no-tech start, or live where other platforms can't pay them | **Gumroad** | No monthly fee, pays out almost everywhere, handles worldwide sales tax. |
 | Want to build a full branded store for many products, long term | **Shopify** (later, not usually the first store) | Powerful and scalable, but more setup and a monthly fee. |
+| Have a product that works as a printed book (journal, notebook, logbook, planner, coloring or activity book, workbook) and want buyers to find it in Amazon search | **Amazon KDP** (full guide: `kdp.md`) | Amazon prints and ships each copy when it's ordered: no stock and nothing to pay up front. They earn a royalty after printing costs. |
 
 Rules of thumb:
 - **Recommend one platform now**, plus one backup. Kristin's rule: *your first storefront doesn't have to be forever.*
@@ -89,7 +91,7 @@ Rules of thumb:
 - **Product type matters.** Template packs need somewhere to hold a Canva link (all of these work, with their access PDF). Courses and memberships fit Skool, Systeme.io, Stan, Beacons Creator Plus, Payhip or Gumroad better than Etsy. Build the course itself with `course-building.md`, whichever platform they pick.
 - **Some platforms let you build for them.** If Systeme.io's connector is connected, you can build much of their store directly (see Systeme.io). For the others, you write everything and they click.
 <!-- paid-only -->
-- **Or, on Claude Pro or higher, you click too:** with Claude in Chrome connected, you fill in their shop and listing in their own browser while they watch, on any storefront except Etsy and Systeme.io (`chrome.md`). Signing in, money, ID and the Publish click stay theirs.
+- **Or, on Claude Pro or higher, you click too:** with Claude in Chrome connected, you fill in their shop and listing in their own browser while they watch, on any storefront except Etsy, Systeme.io and Amazon KDP (`chrome.md`). Signing in, money, ID and the Publish click stay theirs.
 <!-- /paid-only -->
 - **Etsy needs their own designs.** PLR content sold as-is breaks Etsy's rules (digital items must be made or designed by the seller).
 
@@ -383,6 +385,11 @@ Suggest it only if they already have several products or want a long-term brand 
 - **Hotmart** (Brazil and Latin America): the leading local platform for digital products, around 9.9% plus a small fixed fee per sale. Check https://hotmart.com before recommending.
 
 For any other country, search for the current options, then check each against Step 1 before recommending.
+
+## Amazon KDP (a printed book on Amazon)
+
+**Best for:** a product that works as a printed book, found in Amazon search. Amazon prints, ships and handles the buyer. **Tech:** beginner friendly, but the print files need care.
+Everything for it is in `kdp.md`: when it fits, building the book and cover in Canva, the account, the listing, the price and the launch. Follow that file instead of the rounds in `step-apply.md`.
 
 ## Any other platform they choose (ThriveCart, Podia, Kajabi, Lemon Squeezy, Shopify, Selar, Hotmart...)
 

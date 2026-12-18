@@ -29,7 +29,7 @@ Look where buyers shop, not only at what people search for:
 - **Etsy** (the biggest one for printables, planners and Canva templates)
 - **Pinterest** (what people save and plan with)
 - Gumroad, Payhip, Stan Store and Creative Market pages that show up in search
-- Amazon, if it's a planner, journal or workbook
+- Amazon, if it's a planner, journal, notebook, workbook, or a coloring or activity book, and always when they want to sell a printed book on Amazon (`kdp.md`)
 
 **Find at least 10 to 15 similar products,** from at least 2 places where buyers shop. For each, note the title, where it's sold, the price, any visible sign of sales (review count, "Bestseller" badge, "in X baskets") and the link. Count only real products you opened, or saw in their screenshots. If the market truly has fewer, that's a finding: say how many you found and where you looked (`rules.md`, rule 6).
 
@@ -124,7 +124,7 @@ How trips work:
    Use Google, Pinterest or Amazon instead if this isn't something people buy on Etsy.
 6. **Reddit or YouTube comments** (for problems people vent about, or how-to topics):
    > Open this: {https://www.reddit.com/search/?q=their+phrase} (or {https://www.youtube.com/results?search_query=their+phrase}), open the post or video that sounds most like your buyer, and screenshot the comments.
-7. **Amazon or Pinterest**, if it's a planner, journal or workbook (Amazon) or something people save and plan with (Pinterest):
+7. **Amazon or Pinterest**, if it's a planner, journal, notebook, workbook, or a coloring or activity book (Amazon) or something people save and plan with (Pinterest):
    > Search {Amazon or Pinterest} for **"{phrase}"** and screenshot the first page.
 
 Reading their screenshots:

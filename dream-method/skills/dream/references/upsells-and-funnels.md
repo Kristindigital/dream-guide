@@ -71,6 +71,7 @@ Re-check on the official page before giving clicks.
 | **Systeme.io** | **Order bump** (one per order form) and **one-click upsell and downsell** steps, on every plan including Free. One-click works with Stripe or PayPal. | See below. Official: https://systeme.io/pricing |
 | **Payhip** | **Cross-sells:** when they add a product to the cart or tap Buy Now, a discounted add-on is offered, optionally as a pop-up. **Upgrade discounts** are offered after checkout. | **Marketing** → **Cross Selling** → **Add Cross-Sell** → choose the trigger product → choose the add-on and its discount. Official: https://help.payhip.com/article/89-cross-selling |
 | **Gumroad** | **Upsells at checkout:** suggest an extra product (with an optional discount), swap the product in the cart, or offer an upgraded version. | **Checkout** → **Upsells** → **New upsell**. Official: https://help.gumroad.com/article/331-creating-upsells |
+| **Amazon KDP** | No add-ons at checkout, and Amazon keeps the buyer's details. Their next book shows on their Amazon author page (`kdp.md`). | Their author page in Author Central (`kdp.md`, Round 10). |
 | **Skool** | No add-on at checkout. Sell the next product as a **Buy now** course, or offer one paid upgrade (`skool.md`, Step 10). | Classroom → the course → **Edit course** → **Buy now**. |
 | **Shopify** | Through apps from the Shopify App Store. | Later, when they grow into it. |
 
@@ -102,7 +103,7 @@ Plan the whole funnel before creating any step. **Steps can't be reordered with 
 - If they ever run ads, small sales can cover part of the ad cost. That's a possibility, never a promise.
 
 **When:** in Market, once their first product is for sale. Or in Apply, if they chose Systeme.io, Stan or Beacons for an email list and already have a freebie.
-**Where it works:** Systeme.io, Stan Store, Beacons, Payhip and Gumroad. **Not Etsy:** Etsy doesn't allow collecting buyers' emails for marketing or sending them elsewhere. **Skool:** a free community already works as the freebie.
+**Where it works:** Systeme.io, Stan Store, Beacons, Payhip and Gumroad. **Not Etsy:** Etsy doesn't allow collecting buyers' emails for marketing or sending them elsewhere. **Not Amazon KDP:** Amazon keeps the buyer's details (`kdp.md`). **Skool:** a free community already works as the freebie.
 
 ### The pieces
 

@@ -56,6 +56,7 @@ Before you show any shop-level words, check them: would they still be true if th
 | **Payhip** | **Store** → **Launch Your Store Builder:** theme, colors and fonts. Product image shape: the **Products** page → the **Collection** section → **Aspect ratio**. | The product images |
 | **Gumroad** | Their profile and product page settings. Ask what they see. | The cover and thumbnail |
 | **Skool** | `skool.md`, Step 1 (name, colors, icon) | Icon, cover, course covers, About page graphics |
+| **Amazon KDP** | No shop or color settings. Their author page in Author Central (`kdp.md`, Round 10). | The book cover, and A+ Content images if they add them |
 
 ---
 

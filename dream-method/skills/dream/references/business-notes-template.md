@@ -86,6 +86,7 @@ Status: not started
 - My brand / shop name (the same everywhere: storefront, socials, email):
 - Selling on: (platform) because:
 - Backup platform:
+- My printed book (Amazon KDP only): trim size, ink and paper, page count, low-content book (yes/no), ISBN or none, book link:
 - Title:
 - Description: (approved, saved here or in the listing)
 - Tags: (Etsy)

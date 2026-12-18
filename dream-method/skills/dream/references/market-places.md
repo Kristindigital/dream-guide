@@ -190,6 +190,7 @@ Facts below were checked on each platform's own help pages in October 2026. Fees
 
 ### Amazon KDP (a printed version on Amazon)
 
+**Selling only on Amazon, or Amazon first?** KDP can be their main shop: follow `kdp.md` for everything, from the print files to the launch. This section is for adding a printed version once another shop is running, and the steps are the same (`kdp.md`, sections 2 and 3).
 **Fits:** planners, journals, logbooks, notebooks and workbooks, anything that works as a printed book. Buyers find it in Amazon search, and Amazon prints and ships each copy when it's ordered.
 **What it takes:**
 - A new version of their product, built in their Canva: a print-ready interior PDF (paperbacks need at least 24 pages) and a full cover (front, spine and back). Take the trim size, bleed and cover size from KDP's own help pages and cover tools for their page count. Never guess a size.

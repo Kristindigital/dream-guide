@@ -14,6 +14,7 @@ Facts here were checked on Claude's own help pages on December 14, 2026: https:/
 
 **Where to offer it:** Apply, Round 2 (their shop) and Round 9 (their listing), on these platforms: **Stan Store, Beacons, Payhip, Gumroad, Skool**, and any other storefront they set up in a web browser.
 - **Systeme.io:** use its connector instead (`storefronts.md`, Systeme.io). It builds inside their account directly and does more.
+- **Amazon KDP: not offered. Keep the step-by-step walkthrough** (`kdp.md`). Their KDP account holds their legal name, tax profile and bank details, and is usually their Amazon shopping account too, so they do the clicks there. If they ask, say so kindly in one line.
 - **Etsy: not for now. Keep the step-by-step walkthrough.** Etsy's Terms of Use (section 6C, effective December 16, 2026: https://www.etsy.com/legal/terms-of-use) say Etsy may allow, limit or block AI helpers and browser extensions at any time, and that anything one does counts as the seller's own action. A brand-new shop is the easiest to lose, so never risk theirs. If they ask about Etsy, say this kindly in one line.
 
 **How to offer it:** once, in Round 2, when they're starting a shop (answer b or c) on one of the platforms above. If you already know they're on a phone or the free plan, don't offer it. It's never a push: the walkthrough is always a fine choice.

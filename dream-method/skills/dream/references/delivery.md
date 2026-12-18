@@ -19,6 +19,7 @@ Facts were checked on each platform's own pages in October 2026. Screens change:
 | **Gumroad** | Route A: the product's Content tab. | Route C: inside a thank-you PDF. |
 | **Skool** | Route A: a resource file in a classroom lesson (`skool.md`, Step 4). | Route E: the link inside the lesson. |
 | **Systeme.io (sold in a funnel)** | Route B (a Google Drive link) or Route D (a Systeme.io course). | Route E: the link on the thank-you page and in the delivery email. |
+| **Amazon KDP (a printed book)** | Nothing to deliver: Amazon prints and ships each copy. Their two print files are the delivery (`kdp.md`, section 2). | Not possible: a printed book has no link to click. |
 | **A bundle or several items, anywhere** | Route C: a thank-you PDF ("Bundles, step by step"). | Route C: a thank-you PDF ("Bundles, step by step"). |
 | **A game or tracker (playable version), anywhere** | Route F: a play link in a thank-you PDF, with the file as a backup. | Route F. |
 

@@ -3,6 +3,10 @@
 Newest version first. Written for students: plain words, 2 to 4 lines per version.
 This is the only copy to edit. `build.sh` copies it into the update skill.
 
+## 0.6.7
+
+- **Sell a printed book on Amazon:** Amazon KDP can now be your shop, for journals, notebooks, planners, coloring and activity books and workbooks. Amazon prints and ships each copy for you. Your guide builds your book and cover in Canva at Amazon's sizes, writes your title, keywords and description, works out your price, and walks you through KDP step by step. Type **Sell it on Amazon as a printed book**.
+
 ## 0.6.6
 
 - **Claude Code's new look:** Claude Code now picks your folder with a button at the top. Your guide's steps match it: click **+ New**, then the folder button, then **My DREAM Business**, and type **Keep going**.

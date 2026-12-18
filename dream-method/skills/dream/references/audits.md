@@ -3,7 +3,7 @@
 Read this whenever they ask you to check, review or audit a page a buyer sees ("check my listing", "why isn't this selling?", "look at my sales page"), in Market Round 3 (get found), and in check-ins when the numbers point to a message or offer problem (`keep-growing.md`).
 The goal: *the 3 fixes that will help most, ready to use.* Never a 30-point report card.
 
-**What you can check here:** an Etsy listing, their Etsy shop page, a sales or product page (Systeme.io, Stan Store, Beacons, Payhip, Gumroad), their storefront home page, a freebie sign-up page and its thank-you page, their Pinterest profile and pins, and an email. Their Skool About page: use `skool.md`.
+**What you can check here:** an Etsy listing, their Etsy shop page, a sales or product page (Systeme.io, Stan Store, Beacons, Payhip, Gumroad), their storefront home page, an Amazon book page (`kdp.md`, Round 11, for what to look at), a freebie sign-up page and its thank-you page, their Pinterest profile and pins, and an email. Their Skool About page: use `skool.md`.
 **Instagram, Facebook or YouTube profiles** belong to Kristin's REACH Engine (her social media add-on). If it's available in this chat (`dream-content`, or `reach-engine` on free Claude), hand off. If not, follow `step-market.md`, "If they want social media".
 
 ---

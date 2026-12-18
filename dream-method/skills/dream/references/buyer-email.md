@@ -11,6 +11,7 @@ Tell them why in one line:
 ## 1. Who does what
 
 - **The platform adds the download itself** on Stan, Beacons, Payhip, Gumroad and Etsy. Their words go around it. Never add a second download link there.
+- **Amazon KDP: skip this.** Amazon sends the order and shipping emails, and sellers can't email Amazon buyers (`kdp.md`).
 - **On Systeme.io the email is the delivery.** You build it with the download button or link from Round 8 (`storefronts.md`, Systeme.io).
 - **Some platforms have one email for each product, and some have one for the whole shop:**
 

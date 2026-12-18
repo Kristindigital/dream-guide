@@ -32,7 +32,7 @@ Save their choice in Decisions (for example "Etsy: steps in my own words") and f
 **Missing more than one of these** (their tone, the Etsy question, Round 2's questions)? Ask them together, in one numbered message, each with your pick, instead of one per message.
 
 Decide these quietly, without asking:
-- **Page size:** US Letter if most of their buyers are in the US or Canada, A4 everywhere else.
+- **Page size:** US Letter if most of their buyers are in the US or Canada, A4 everywhere else. **Selling it as a printed book on Amazon** (their notes say Amazon KDP)? Build it as a book instead, at the book's size: `kdp.md`, section 2.
 - **Canva Pro:** it's only needed for a Canva template pack (buyers get a template link) and SVG files. If their product needs it and they don't have it, say so in one line now, and offer the version that works on a free account.
 - **Graphics kit:** check the first rule in blueprint 4 now, before anything else.
 - **Which way to build:** follow the "Build in" line in their blueprint. In short:
